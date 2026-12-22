@@ -9,7 +9,7 @@
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sakshi-khakhal-578559327/)
-[![GitHub](https://img.shields.io/badge/GitHub-SakshiKdev-black?style=for-the-badge&logo=github)](https://github.com/SakshiKdev)
+[![GitHub](https://img.shields.io/badge/GitHub-SakshiKhakhal05-black?style=for-the-badge&logo=github)](https://github.com/SakshiKhakhal05)
 
 </div>
 
@@ -161,7 +161,7 @@ I'm always interested in **software development, DSA, AI/ML and interesting proj
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sakshi-khakhal-578559327/)
-[![GitHub](https://img.shields.io/badge/GitHub-SakshiKdev-black?style=for-the-badge&logo=github)](https://github.com/SakshiKdev)
+[![GitHub](https://img.shields.io/badge/GitHub-SakshiKhakhal05-black?style=for-the-badge&logo=github)](https://github.com/SakshiKhakhal05)
 
 <br><br>
 
