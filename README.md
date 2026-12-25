@@ -1,151 +1,49 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:38bdf8&height=240&section=header&text=Sakshi%20Khakhal&fontColor=ffffff&fontSize=44&fontAlignY=32&desc=ECE%20%40%20NIT%20Jalandhar&descSize=18&descAlignY=55" width="100%" alt="Sakshi Khakhal, ECE at NIT Jalandhar" />
+</p>
 
-# 👋 Hi, I'm Sakshi!
+<p align="center">
+  Full-stack web developer (MERN), also exploring computer vision.<br><br>
+  <a href="https://www.linkedin.com/in/sakshi-khakhal-578559327/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge" alt="LinkedIn" /></a>
+</p>
 
-### ECE @ NIT Jalandhar • Software Developer • Problem Solver
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Building+practical+software+projects;Solving+DSA+problems+in+C%2B%2B;Exploring+AI+%26+Computer+Vision;Learning+something+new+every+day" />
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sakshi-khakhal-578559327/)
-[![GitHub](https://img.shields.io/badge/GitHub-SakshiKhakhal05-black?style=for-the-badge&logo=github)](https://github.com/SakshiKhakhal05)
-
-</div>
-
----
-
-## 🌱 About Me
-
-I'm a **B.Tech Electronics & Communication Engineering student at NIT Jalandhar**, interested in building software that solves practical problems.
-
-- 💻 Exploring **Full-Stack Web Development**
-- 🧠 Practicing **Data Structures & Algorithms in C++**
-- 🤖 Exploring **AI & Computer Vision**
-- 🚀 Building projects to turn ideas into working products
-- 🎯 Currently focused on improving my problem-solving and software development skills
-
----
-
-# 💻 Tech Stack
-
-### 🚀 Development
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### ⚙️ Backend & Database
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square)
-
-### 🤖 AI / Computer Vision
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111111?style=flat-square)
-![ByteTrack](https://img.shields.io/badge/ByteTrack-6C63FF?style=flat-square)
-
-### 🛠️ Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-# 🚀 Featured Projects
+## Selected work
 
 <table>
 <tr>
-<td width="50%">
-
-### 🔎 Document Search Engine
-
-A lightweight search engine built using an **inverted index** and **TF-based ranking** for efficient document searching.
-
-**Tech:** Python • Flask • SQLite • JavaScript
-
-[View Project →](https://github.com/SakshiKhakhal05/document-search-engine)
-
+<td width="33%" valign="top">
+<h3><a href="https://github.com/SakshiKhakhal05/mess-queue-detection-system">Mess Queue Detection</a></h3>
+Detects and tracks people in a college mess queue.<br><br>
+<code>Python</code> <code>YOLO</code> <code>ByteTrack</code>
 </td>
-
-<td width="50%">
-
-### 🍽️ Mess Queue Detection System
-
-A computer-vision system that detects and tracks people in a college mess queue using **YOLO + ByteTrack**.
-
-**Tech:** Python • YOLO • ByteTrack • Computer Vision
-
-[View Project →](https://github.com/SakshiKhakhal05/mess-queue-detection-system)
-
+<td width="33%" valign="top">
+<h3><a href="https://github.com/SakshiKhakhal05/document-search-engine">Document Search Engine</a></h3>
+Searches documents using an inverted index and TF ranking.<br><br>
+<code>Python</code> <code>Flask</code> <code>SQLite</code>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Diyajoshi0919/local-tutor">Local Tutor</a></h3>
+Offline study helper, in progress with a team of 3. I build the frontend.<br><br>
+<code>React</code> <code>Tailwind</code>
 </td>
 </tr>
-
-<tr>
-<td width="50%">
-
-
-
-
 </table>
 
----
+## Toolbox
 
-# 🧠 DSA & Problem Solving
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,tailwind,html,css,cpp,python,git,github,vscode&perline=7" alt="MongoDB, Express, React, Node.js, JavaScript, Tailwind, HTML, CSS, C++, Python, Git, GitHub, VS Code" />
+</p>
 
-<div align="center">
+## Problem solving
 
-### `C++` • `LeetCode` • `Striver DSA Sheet`
+Working through the Striver DSA Sheet and LeetCode in C++: arrays, strings, binary search, linked lists, stacks and queues, trees, graphs and dynamic programming.
 
-</div>
+## GitHub activity
 
-Currently strengthening:
-
-`Arrays` `Strings` `Binary Search` `Linked List`  
-`Stack & Queue` `Trees` `Graphs` `Dynamic Programming`
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=SakshiKhakhal05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiKhakhal05&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=SakshiKhakhal05&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🌐 Let's Connect
-
-<div align="center">
-
-I'm always interested in **software development, DSA, AI/ML and interesting projects.**
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sakshi-khakhal-578559327/)
-[![GitHub](https://img.shields.io/badge/GitHub-SakshiKhakhal05-black?style=for-the-badge&logo=github)](https://github.com/SakshiKhakhal05)
-
-<br><br>
-
-⭐ *Thanks for visiting my profile!*
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SakshiKhakhal05&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiKhakhal05&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+</p>
