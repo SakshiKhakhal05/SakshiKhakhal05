@@ -71,7 +71,7 @@ A lightweight search engine built using an **inverted index** and **TF-based ran
 
 **Tech:** Python • Flask • SQLite • JavaScript
 
-[View Project →](https://github.com/SakshiKdev/document-search-engine)
+[View Project →](https://github.com/SakshiKhakhal05/document-search-engine)
 
 </td>
 
@@ -83,7 +83,7 @@ A computer-vision system that detects and tracks people in a college mess queue 
 
 **Tech:** Python • YOLO • ByteTrack • Computer Vision
 
-[View Project →](https://github.com/SakshiKdev/mess-queue-detection-system)
+[View Project →](https://github.com/SakshiKhakhal05/mess-queue-detection-system)
 
 </td>
 </tr>
@@ -91,28 +91,9 @@ A computer-vision system that detects and tracks people in a college mess queue 
 <tr>
 <td width="50%">
 
-### 🛍️ ShopSphere
 
-A React-based e-commerce application with product browsing, routing, cart functionality and persistent cart storage.
 
-**Tech:** React • JavaScript • React Router • Context API
 
-[View Project →](https://github.com/SakshiKdev/ShopSphere)
-
-</td>
-
-<td width="50%">
-
-### 🧩 Quiz Platform
-
-A web-based quiz application focused on interactive quiz experiences and frontend development.
-
-**Tech:** JavaScript • HTML • CSS
-
-[View Project →](https://github.com/SakshiKdev/quiz-platform)
-
-</td>
-</tr>
 </table>
 
 ---
@@ -136,9 +117,9 @@ Currently strengthening:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SakshiKdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SakshiKhakhal05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiKdev&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiKhakhal05&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 
 </div>
 
@@ -146,7 +127,7 @@ Currently strengthening:
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=SakshiKdev&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=SakshiKhakhal05&theme=tokyonight&hide_border=true" />
 
 </div>
 
